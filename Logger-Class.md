@@ -14,6 +14,7 @@ This function generates a path with filename based on the current time and date.
 #### `void Logger::log(std::string tag, std::string message, bool silent = false);`
 
 This function logs out a message with a timestamp and a tag. Sample output:
+
 `(03.03.2020 - 20:43:21): [tag] message`
 
 #### Parameters: 
