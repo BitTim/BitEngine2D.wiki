@@ -10,7 +10,7 @@ The Game Class contains all the base functions that have to be accessible in the
 #### `Game::init(std::string title, int x, int y, int w, int h, bool fullscreen)`
 
 The `init()` function handles the initalization of the Engine.
-Parameters:
+#### Parameters:
 * `title`     The title of the created window for the game
 * `x`         The x position where the window gets initialized to. Usually `SDL_WINDOWPOS_UNDEFINED`
 * `y`         The y position where the window gets initialized to. Usually `SDL_WINDOWPOS_UNDEFINED`
