@@ -7,7 +7,7 @@ The Game Class contains all the base functions that have to be accessible in the
 
 ## Functions:
 
-### `Game::init(std::string title, int x, int y, int w, int h, bool fullscreen)`
+#### `Game::init(std::string title, int x, int y, int w, int h, bool fullscreen)`
 
 The `init()` function handles the initalization of the Engine.
 Parameters:
@@ -18,18 +18,18 @@ Parameters:
 * `h`         The height of the created window. If `fullscreen` flag is set, this is the vertical screen resolution
 * `fullscreen` Determines if the game should run in fullscreen or windowed mode.
 
-### `Game::handleEvents()`
+#### `Game::handleEvents()`
 
 The `handleEvents()` polls events and stores them in `Game::event`
 
-### `Game::update()`
+#### `Game::update()`
 
 The `update()` function updates every object and handles changes each frame.
 
-### `Game::render()`
+#### `Game::render()`
 
 The `render()` function draws the current frame into the window.
 
-### `Game::terminate()`
+#### `Game::terminate()`
 
 The `terminate()` functions frees up memory and quits SDL
