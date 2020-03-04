@@ -1,5 +1,5 @@
 # Asset Manager
-The Asset Manager manages textures, fonts and colors. The Texture management utilizes the [Texture Manager][manager_texture]
+The Asset Manager manages textures, fonts and colors. The Texture management utilizes the [Texture Manager](https://github.com/BitTim/BitEngine2D/wiki/Texture-Manager)
 ## Functions:
 #### `void AssetManager::addTexture(std::string id, std::string path);`
 
