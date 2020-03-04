@@ -17,4 +17,4 @@
 [module_managers]: https://github.com/bittim/bitengine2d/wiki/Managers
 [manager_texture]: https://github.com/bittim/bitengine2d/wiki/Texture-Manager
 [manager_asset]: https://github.com/bittim/bitengine2d/wiki/Asset-Manager
-[module_util]: https://github.com/bittim/bitengine2d/wiki/Util-Module
+[module_util]: https://github.com/bittim/bitengine2d/wiki/Util-Class
