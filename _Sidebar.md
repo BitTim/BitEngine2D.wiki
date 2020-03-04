@@ -4,8 +4,8 @@
     * [Game Class][module_game]
     * [Logger Class][module_logger]
     * [Vector2D Class][module_vector2d]
-    * [Managers] [module_managers]
-        * [Texture Manager] [manager_texture]
+    * [Managers][module_managers]
+        * [Texture Manager][manager_texture]
 
 [home]: https://github.com/bittim/bitengine2d/wiki/Home
 [modules]: https://github.com/bittim/bitengine2d/wiki/Modules
